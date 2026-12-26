@@ -1,6 +1,6 @@
 # Evaluation
 
-All numbers are from 26 December 2026, without a GitHub token, on one Windows machine. Live services change, so a rerun will differ. The cases are in [evals/](https://github.com/a5oq/gemhound/tree/main/evals), and you can repeat the runs:
+Unless a line says otherwise, numbers are from 26 December 2026, without a GitHub token, on one Windows machine. Live services change, so a rerun will differ. The cases are in [evals/](https://github.com/a5oq/gemhound/tree/main/evals), and you can repeat the runs:
 
 ```sh
 python evals/live.py detection
@@ -78,8 +78,8 @@ These targets were settled during development, not before it.
 | Status cannot be claimed without a recorded check | enforced and tested | yes |
 | Quick search under 10 seconds, without quota waits | 1 of 15 took 18 seconds | **no** |
 | Under 300 tokens in every session | about 230 | yes |
-| Unit tests pass on Python 3.9, 3.12 and 3.14 | on Windows only so far | partly |
-| Sandbox passes its tests with a real container | not run yet | **open** |
+| Unit tests pass on Python 3.9, 3.12 and 3.14 | Windows and Linux: all. macOS: 3.9 and 3.12; GitHub had no machine free for 3.14 | partly |
+| Sandbox passes its tests with a real container | Docker on Linux, in CI | yes |
 | Installs and uninstalls cleanly | plugin on Windows; copy and `npx skills` installed | yes |
 
 ## What was not measured
@@ -88,5 +88,5 @@ These targets were settled during development, not before it.
 - Sandbox tests on a real project. The development machine had no container runtime. CI runs the sandbox against small sample projects on Linux.
 - Whether Claude starts the skill by itself for every suitable request.
 - YouTube search with an API key, which has only been tested against recorded responses.
-- macOS and Linux, before CI first runs.
+- Live searches on macOS and Linux. CI runs the unit tests there, not the searches.
 - Other agents than Claude Code.
