@@ -21,21 +21,24 @@ jobs:
         python: ["3.9", "3.12", "3.14"]
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
-      - uses: actions/setup-python@v5
+      # uv supplies every Python version on every system; runner images drop old ones.
+      - uses: astral-sh/setup-uv@v10.4.2
         with:
-          python-version: ${{ matrix.python }}
-      - run: python -m unittest discover -s tests -t . -v
+          enable-cache: false
+      - run: uv run --no-project --python ${{ matrix.python }} python -m unittest discover -s tests -t . -v
 
   lint:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
-      - uses: astral-sh/setup-uv@v5
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          enable-cache: false
       - run: uvx ruff@0.8.0 check .
       - name: Validate against the Agent Skills reference library
         run: uvx --from "git+https://github.com/agentskills/agentskills#subdirectory=skills-ref" skills-ref validate skills/gemhound
@@ -44,10 +47,10 @@ jobs:
     # The unit tests check the container arguments. This runs a real container.
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - run: python -m unittest tests.integration_sandbox -v
