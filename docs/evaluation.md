@@ -78,7 +78,7 @@ These targets were settled during development, not before it.
 | Status cannot be claimed without a recorded check | enforced and tested | yes |
 | Quick search under 10 seconds, without quota waits | 1 of 15 took 18 seconds | **no** |
 | Under 300 tokens in every session | about 230 | yes |
-| Unit tests pass on Python 3.9, 3.12 and 3.14 | Windows and Linux: all. macOS: 3.9 and 3.12; GitHub had no machine free for 3.14 | partly |
+| Unit tests pass on Python 3.9, 3.12 and 3.14 | all three on Windows, Linux and macOS, over two CI runs | yes |
 | Sandbox passes its tests with a real container | Docker on Linux, in CI | yes |
 | Installs and uninstalls cleanly | plugin on Windows; copy and `npx skills` installed | yes |
 
