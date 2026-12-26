@@ -1,0 +1,21 @@
+name: Bug
+description: An error or crash
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: "What happened?"
+      description: "Include the command and its full output."
+    validations: {required: true}
+  - type: textarea
+    id: doctor
+    attributes:
+      label: "Output of doctor"
+      render: "text"
+    validations: {required: true}
+  - type: input
+    id: system
+    attributes:
+      label: "Operating system and Python version"
+    validations: {required: true}

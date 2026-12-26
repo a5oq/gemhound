@@ -1,0 +1,31 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check the tag, the version and leftover placeholders
+        run: |
+          version=$(python skills/gemhound/scripts/gemhound.py --version)
+          test "v$version" = "$GITHUB_REF_NAME"
+          ! grep -rn "OWNER/gemhound" README.md docs .claude-plugin .github/ISSUE_TEMPLATE SECURITY.md CONTRIBUTING.md
+      - run: python -m unittest discover -s tests -t .
+      - name: Package the skill
+        run: |
+          mkdir dist
+          (cd skills && zip -r ../dist/gemhound.skill gemhound -x '*__pycache__*')
+          (cd dist && sha256sum gemhound.skill > SHA256SUMS)
+      - run: gh release create "$GITHUB_REF_NAME" dist/* --generate-notes
+        env:
+          GH_TOKEN: ${{ github.token }}

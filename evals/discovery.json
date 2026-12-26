@@ -1,0 +1,18 @@
+[
+ {"need": "Open-source alternative to Calendly", "kind": "app", "queries": ["calendly alternative", "appointment scheduling", "booking scheduling self hosted"],
+  "expect": ["calcom/cal.com", "alextselegidis/easyappointments"]},
+ {"need": "MCP server so an agent can control a browser", "kind": "mcp", "queries": ["browser mcp", "playwright mcp", "browser automation mcp server"],
+  "expect": ["microsoft/playwright-mcp", "ChromeDevTools/chrome-devtools-mcp", "browserbase/mcp-server-browserbase"]},
+ {"need": "Library for terminal user interfaces in Rust", "kind": "library", "language": "Rust", "queries": ["terminal ui", "tui library", "terminal user interface"],
+  "expect": ["ratatui/ratatui", "gyscos/cursive", "crossterm-rs/crossterm"]},
+ {"need": "Extract tables from PDF files in Python", "kind": "library", "language": "Python", "queries": ["pdf table extraction", "pdf parser", "extract tables pdf"],
+  "expect": ["jsvine/pdfplumber", "camelot-dev/camelot", "chezou/tabula-py", "docling-project/docling"]},
+ {"need": "Self-hosted replacement for Google Photos with phone backup", "kind": "app", "queries": ["google photos alternative", "photo management self hosted", "photo backup"],
+  "expect": ["immich-app/immich", "photoprism/photoprism", "LibrePhotos/librephotos"]},
+ {"need": "Claude Code skill for test-driven development", "kind": "skill", "queries": ["test driven development", "tdd skill", "claude code testing"],
+  "expect": ["obra/superpowers", "mattpocock/skills"]},
+ {"need": "Drag and drop library for React", "kind": "library", "language": "TypeScript", "queries": ["react drag drop", "dnd react", "sortable react"],
+  "expect": ["clauderic/dnd-kit", "atlassian/pragmatic-drag-and-drop", "hello-pangea/dnd"]},
+ {"need": "Small text to speech model that runs locally", "kind": "model", "queries": ["text to speech", "kokoro", "tts"],
+  "expect": ["hf:hexgrad/Kokoro-82M"]}
+]

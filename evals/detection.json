@@ -1,0 +1,19 @@
+[
+ {"repo": "request/request", "flags": ["ABANDONED", "DEPRECATED"]},
+ {"repo": "atlassian/react-beautiful-dnd", "flags": ["ARCHIVED"]},
+ {"repo": "atom/atom", "flags": ["ARCHIVED"]},
+ {"repo": "gorhill/uMatrix", "flags": ["ARCHIVED"]},
+ {"repo": "facebook/create-react-app", "flags": ["DEPRECATED"]},
+ {"repo": "kennethreitz/super-agent-orchestrator-pro", "flags": ["NOT_FOUND"]},
+ {"repo": "pallets/flask-ultra-fast", "flags": ["NOT_FOUND"]},
+ {"repo": "hashicorp/terraform", "flags": ["NOT_OPEN_SOURCE"]},
+ {"repo": "n8n-io/n8n", "flags": ["NOT_OPEN_SOURCE"]},
+ {"repo": "vis2k/Mirror", "flags": ["MOVED"]},
+ {"repo": "grafana/grafana", "flags": ["AGPL"]},
+ {"repo": "psf/requests", "flags": []},
+ {"repo": "pallets/flask", "flags": []},
+ {"repo": "ratatui/ratatui", "flags": []},
+ {"repo": "immich-app/immich", "flags": []},
+ {"repo": "microsoft/playwright-mcp", "flags": []},
+ {"repo": "jsvine/pdfplumber", "flags": []}
+]

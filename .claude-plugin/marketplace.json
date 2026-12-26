@@ -1,0 +1,12 @@
+{
+  "name": "gemhound",
+  "description": "Evidence-first discovery of open-source software",
+  "owner": {"name": "Gemhound contributors"},
+  "plugins": [
+    {
+      "name": "gemhound",
+      "source": "./",
+      "description": "Finds, verifies and ranks existing repositories, skills, MCP servers and tools, with evidence for every recommendation."
+    }
+  ]
+}

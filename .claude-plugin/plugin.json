@@ -1,0 +1,10 @@
+{
+  "name": "gemhound",
+  "version": "0.1.0",
+  "description": "Finds, verifies and ranks existing repositories, skills, MCP servers and tools, with evidence for every recommendation.",
+  "author": {"name": "Gemhound contributors"},
+  "homepage": "https://github.com/a5oq/gemhound",
+  "repository": "https://github.com/a5oq/gemhound",
+  "license": "MIT",
+  "keywords": ["discovery", "research", "open-source", "github", "mcp", "skills", "security"]
+}

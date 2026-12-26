@@ -1,0 +1,16 @@
+[
+ {"need": "Background job queue for Node.js", "kind": "library", "language": "TypeScript", "queries": ["job queue", "background jobs postgres", "redis queue nodejs"],
+  "expect": ["taskforcesh/bullmq", "timgit/pg-boss", "graphile/worker"]},
+ {"need": "Password manager I can host myself", "kind": "app", "queries": ["password manager self hosted", "password manager server", "bitwarden server"],
+  "expect": ["dani-garcia/vaultwarden", "bitwarden/server", "passbolt/passbolt_api"]},
+ {"need": "MCP server for GitHub issues and pull requests", "kind": "mcp", "queries": ["github mcp server", "github mcp", "pull request mcp"],
+  "expect": ["github/github-mcp-server"]},
+ {"need": "Library for writing command line programs in Python", "kind": "library", "language": "Python", "queries": ["command line interface", "cli framework", "argument parser"],
+  "expect": ["pallets/click", "fastapi/typer", "google/python-fire"]},
+ {"need": "Self-hosted uptime monitoring with a status page", "kind": "app", "queries": ["uptime monitoring", "status page", "uptime monitor self hosted"],
+  "expect": ["louislam/uptime-kuma", "TwiN/gatus", "statping-ng/statping-ng"]},
+ {"need": "Run language models on my own computer with a chat interface", "kind": "app", "queries": ["local llm", "llm chat ui", "ollama gui"],
+  "expect": ["ollama/ollama", "open-webui/open-webui", "janhq/jan"]},
+ {"need": "Small embedding model for semantic search", "kind": "model", "queries": ["bge small", "all-MiniLM", "embedding"],
+  "expect": ["hf:BAAI/bge-small-en-v1.5", "hf:sentence-transformers/all-MiniLM-L6-v2"]}
+]

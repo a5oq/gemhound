@@ -1,0 +1,17 @@
+line-length = 170
+target-version = "py39"
+
+[lint]
+select = ["E", "F", "W", "B", "UP", "S"]
+ignore = [
+  "UP031",  # %-formatting is used throughout
+  "S310",   # URLs are checked by net.assert_public
+  "S603", "S607",  # git and docker are run with argument lists, never a shell
+  "S110", "S112",
+  "B904",
+]
+
+[lint.per-file-ignores]
+"tests/*" = ["S105", "S106"]  # fake tokens in tests
+"skills/gemhound/scripts/gemhound.py" = ["UP036"]  # friendly message on old Python
+"skills/gemhound/scripts/ghlib/sandbox.py" = ["S108"]  # /tmp inside the container

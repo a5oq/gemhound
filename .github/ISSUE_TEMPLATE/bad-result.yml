@@ -1,0 +1,20 @@
+name: Bad result
+description: A poor recommendation, a missed project or a wrong fact
+labels: [result]
+body:
+  - type: textarea
+    id: request
+    attributes:
+      label: "What did you ask for?"
+    validations: {required: true}
+  - type: textarea
+    id: got
+    attributes:
+      label: "What did you get?"
+      description: "Paste the relevant part of the answer or report."
+    validations: {required: true}
+  - type: textarea
+    id: expected
+    attributes:
+      label: "What should it have been, and how do you know?"
+    validations: {required: true}
